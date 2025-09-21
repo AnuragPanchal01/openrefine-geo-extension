@@ -57,7 +57,7 @@ This extension is built as part of the OpenRefine build process. The functions a
 
 ## Contributing
 
-This extension was created in response to [GitHub issue #6570](https://github.com/OpenRefine/OpenRefine/issues/6570). For bug reports or feature requests, please use the main OpenRefine issue tracker.
+For bug reports or feature requests, please use the main OpenRefine issue tracker at https://github.com/OpenRefine/OpenRefine/issues.
 
 ## License
 
