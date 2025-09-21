@@ -1,6 +1,6 @@
 # OpenRefine GEO Extension
 
-This extension adds geographic functions to OpenRefine for coordinate conversion and distance calculations.
+Official OpenRefine extension that adds geographic functions to OpenRefine for coordinate conversion and distance calculations.
 
 **Implements:** [OpenRefine Issue #6570](https://github.com/OpenRefine/OpenRefine/issues/6570)
 
